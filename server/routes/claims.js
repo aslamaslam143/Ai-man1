@@ -99,8 +99,13 @@ router.delete('/:id', async(req, res) => {
         if (!claim) return res.status(404).json({ error: 'Claim not found' });
         res.json({ message: 'Claim deleted successfully' });
     } catch (err) {
-        res.status(500).json({ error: err.message });
-    }
+  console.error(err);
+
+  res.status(500).json({
+    error: err.message,
+    stack: err.stack
+  });
+}
 });
 
 module.exports = router;

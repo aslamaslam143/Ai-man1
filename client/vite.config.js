@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://aiman-bg.vercel.app',
+        target: 'https://ai-man1-82ox.vercel.app/',
         changeOrigin: true,
       }
     }
